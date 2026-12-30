@@ -2,7 +2,6 @@
 
 Browser-based peer-to-peer (P2P) file transfer and messaging web application for local networks. Devices pair via QR code and exchange files directly without uploading them to an intermediary server.
 
-![LocalShare Preview](./image.png)
 
 ## Tech Stack
 - **Frontend:** React, JavaScript, HTML5 / CSS
